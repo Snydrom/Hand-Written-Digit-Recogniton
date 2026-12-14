@@ -104,20 +104,6 @@ class CNN(nn.Module):
 - pip
 - (Optional) A CUDA-capable GPU. The model also trains fine on a CPU.
 
-### Installation
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/Snydrom/Hand-Written-Digit-Recogniton.git
-cd Hand-Written-Digit-Recogniton
-
-# 2. Create and activate a virtual environment
-python -m venv venv
-source venv/bin/activate        # On Windows: venv\Scripts\activate
-
-# 3. Install dependencies
-pip install -r requirements.txt
-```
 
 ### `requirements.txt`
 
