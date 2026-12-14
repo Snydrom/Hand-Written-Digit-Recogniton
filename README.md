@@ -1,11 +1,11 @@
-# ✍️ Handwritten Digit Recognition with PyTorch (MNIST)
+# Handwritten Digit Recognition with PyTorch (MNIST)
 
 A beginner-friendly **Convolutional Neural Network (CNN)** built with **PyTorch** that recognizes handwritten digits (0–9) from the MNIST dataset.
 
 This is a **learning project**. Its main goal is to understand the basics of machine learning, pattern recognition and convolutional neural networks by building a working model from start to finish, not to chase state-of-the-art accuracy.
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
 - [Project Objectives](#-project-objectives)
 - [About the Dataset](#-about-the-dataset)
@@ -14,7 +14,7 @@ This is a **learning project**. Its main goal is to understand the basics of mac
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 1. **Learn the machine learning workflow:** load data, preprocess it, build a model, train it, evaluate it and make predictions.
 2. **Understand pattern recognition:** see how a model learns to tell digits apart from raw pixel values.
@@ -24,7 +24,7 @@ This is a **learning project**. Its main goal is to understand the basics of mac
 
 ---
 
-## 📊 About the Dataset
+## About the Dataset
 
 The [MNIST dataset](http://yann.lecun.com/exdb/mnist/) is a classic starting point for computer vision.
 
@@ -39,7 +39,7 @@ The [MNIST dataset](http://yann.lecun.com/exdb/mnist/) is a classic starting poi
 
 ---
 
-## 🧠 Model Architecture
+## Model Architecture
 
 A small CNN with two convolutional blocks followed by two fully connected layers:
 
@@ -96,7 +96,7 @@ class CNN(nn.Module):
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
