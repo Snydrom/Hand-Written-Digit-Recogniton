@@ -3,14 +3,6 @@
 A beginner-friendly **Convolutional Neural Network (CNN)** built with **PyTorch** that recognizes handwritten digits (0–9) from the MNIST dataset.
 
 This is a **learning project**. Its main goal is to understand the basics of machine learning, pattern recognition and convolutional neural networks by building a working model from start to finish, not to chase state-of-the-art accuracy.
----
-
-## Table of Contents
-
-- [Project Objectives](#-project-objectives)
-- [About the Dataset](#-about-the-dataset)
-- [Model Architecture](#-model-architecture)
-- [Getting Started](#-getting-started)
 
 ---
 
@@ -93,23 +85,3 @@ class CNN(nn.Module):
 - Optimizer: `Adam` (learning rate `0.001`)
 - Batch size: `100`
 - Epochs: `10`
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- Python 3.10 or newer
-- pip
-- (Optional) A CUDA-capable GPU. The model also trains fine on a CPU.
-
-
-### `requirements.txt`
-
-```
-torch
-torchvision
-matplotlib
-numpy
-```
