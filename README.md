@@ -1,6 +1,6 @@
 # Handwritten Digit Recognition with PyTorch (MNIST)
 
-A beginner-friendly **Convolutional Neural Network (CNN)** built with **PyTorch** that recognizes handwritten digits (0–9) from the MNIST dataset.
+A beginner-friendly **Convolutional Neural Network (CNN)** built with **PyTorch (2.15.0)** that recognizes handwritten digits (0–9) from the MNIST dataset.
 
 This is a **learning project**. Its main goal is to understand the basics of machine learning, pattern recognition and convolutional neural networks by building a working model from start to finish, not to chase state-of-the-art accuracy.
 
@@ -50,6 +50,9 @@ Input (1 × 28 × 28)
 ```
 
 ```python
+import torch.nn as nn
+import torch.nn.functional as F
+
 class CNN(nn.Module):
 
     def __init__(self):
@@ -79,6 +82,23 @@ class CNN(nn.Module):
 | **Dropout2d**       | Randomly turns off whole feature maps during training to reduce overfitting      |
 | **Fully Connected** | Combines the learned features to decide which digit it is                        |
 | **Dropout**         | Randomly turns off neurons in the first fully connected layer (p = 0.5) during training |
+
+---
+
+## How to load
+
+```python
+import torch
+from model import CNN
+
+model = CNN()
+state = torch.load("model.pth", map_location="cpu", weights_only=True)
+model.load_state_dict(state)
+model.eval()
+
+```
+
+---
 
 **Training setup:**
 - Loss function: `CrossEntropyLoss`
