@@ -85,21 +85,6 @@ class CNN(nn.Module):
 
 ---
 
-## How to load
-
-```python
-import torch
-from model import CNN
-
-model = CNN()
-state = torch.load("model.pth", map_location="cpu", weights_only=True)
-model.load_state_dict(state)
-model.eval()
-
-```
-
----
-
 **Training setup:**
 - Loss function: `CrossEntropyLoss`
 - Optimizer: `Adam` (learning rate `0.001`)
